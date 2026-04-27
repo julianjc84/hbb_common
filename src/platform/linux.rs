@@ -115,8 +115,7 @@ pub fn is_kde_session() -> bool {
 
 #[inline]
 pub fn is_gdm_user(username: &str) -> bool {
-    username == "gdm" || username == "sddm"
-    // || username == "lightgdm"
+    username == "gdm" || username == "gdm-greeter" || username == "sddm" || username == "lightdm"
 }
 
 #[inline]
